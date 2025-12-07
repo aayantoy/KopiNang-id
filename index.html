@@ -1,0 +1,212 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>KopiNang-Aku</title>
+    <link rel="stylesheet" href="style.css">
+    <link href="https://fonts.googleapis.com/css2?family=Agbalumo&family=Bitcount+Prop+Single:wght@100..900&family=Jaro:opsz@6..72&family=Nabla&family=Open+Sans:ital,wght@0,300..800;1,300..800&family=Poppins:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&family=Science+Gothic:wght@100..900&family=Tiny5&display=swap" rel="stylesheet">
+</head>
+<body>
+    <nav>
+        <div class="navigasi">
+            <div class="pembungkus-navigasi">
+                <a href="#" class="logo"><h1>KopiNang.id</h1></a>
+                <div class="navigasinya">
+                <ul>
+                    <li><a href="booking" class="tombol-nav">Booking</a></li>
+                    <li><a href="Promo" class="tombol-nav">Promo</a></li>
+                    <li><a href="tentang" class="tombol-nav">Tentang</a></li>
+                </ul>
+                </div>
+            </div>
+        </div>
+    </nav>
+    <main>
+        <section class="hero-section"> 
+            <div class="bagian-menu">
+                <H1>DAFTAR MENU</H1>
+                <p>Beli kopi Rp 12.000, beli yang lain gratis kopi</p>
+                <div class="makanan">   
+                    <h3 class="judulmenu">Makanan</h3>
+                    <div class="pembungkus-makanan">
+                        <div class="makanan1">
+                            <img src="assets/img/makanan/bakso.jpg" class="gambar-menu" id="bakso">
+                            <h4 class="namamakanan">Bakso Putin</h4>
+                            <h5>Rp. 15.000</h5>
+                            <p class="deskripsi">Bakso yang diracik kusus oleh agen mata - mata rusia, dengan campuran berbagai macam bagan peledak pilihan yang bakal ngasih rasa pedas maksimal.</p>
+                            <div class="jumlahpesan">
+                                <button onclick="kurangBakso()">-</button>
+                                <span id="mangan1">0</span>
+                                <button onclick="tambahBakso()">+</button>
+                            </div>
+                            <button onclick="bakso()" class="tombolpesan">Pesan</button>
+                        </div>
+                        <div class="makanan1">
+                            <img src="assets/img/makanan/makanBesar.jpg" class="gambar-menu" id="makanBesar">
+                            <h4 class="namamakanan">Paket Wareg</h4>
+                            <h5>Rp. 45.000</h5>
+                            <p class="deskripsi">Dijamin wareg bolo, walaupun bukan nasi padang tapi porsi nasinya lebih padang daripada rumah makan padang itu sendiri. harga murah dan sangat cook untuk anda dan sekleuarga</p>
+                            <div class="jumlahpesan">
+                                <button onclick="kurangWareg()">-</button>
+                                <span id="mangan2">0</span>
+                                <button onclick="tambahWareg()">+</button>
+                            </div>
+                            <button onclick="mbg()" class="tombolpesan">Pesan</button>
+                        </div>
+                        <div class="makanan1">
+                            <img src="assets/img/makanan/nasiGoreng.jpeg" class="gambar-menu" id="nasiGoreng">
+                            <h4 class="namamakanan">NasGor Setengah Mateng</h4>
+                            <h5>Rp. 12.500</h5>
+                            <p class="deskripsi">Buat yang gak begitu doyan pedes aja. nasi goreng sepesial diracik dengan bumbu bumbu pilihan yang didatangkan langsung dari kebun belakang rumahnya kim jong un</p>
+                            <div class="jumlahpesan">
+                                <button onclick="kurangNasgor()">-</button>
+                                <span id="mangan3">0</span>
+                                <button onclick="tambahNasgor()">+</button>
+                            </div>
+                            <button onclick="nasgor()" class="tombolpesan">Pesan</button>
+                        </div>
+                        <div class="makanan1">
+                            <img src="assets/img/makanan/Sate.jpg" class="gambar-menu" id="Sate">
+                            <h4 class="namamakanan">Sate Ban Dalem</h4>
+                            <h5>Rp. 15.000</h5>
+                            <p class="deskripsi">Sate dengan ciri khas lembut, empuk, dan tidak alot. di ambil dari daging kambing pilihan dan diternak langsung sama yang punya cafe ini. beli ini bebas tambah nasi</p>
+                            <div class="jumlahpesan">
+                                <button onclick="kurangSate()">-</button>
+                                <span id="mangan4">0</span>
+                                <button onclick="tambahSate()">+</button>
+                            </div>
+                            <button onclick="sate()" class="tombolpesan">Pesan</button>
+                        </div>
+                    </div>
+                </div>
+                <div class="minuman">
+                    <h3>Minuman</h3>
+                    <div class="pembungkus-minuman">
+                        <div class="minuman1">     
+                            <img src="assets/img/minuman/termendil.jpg" class="gambar-menu" id="termendil">
+                            <h4 class="namamakanan">Termendil</h4>
+                            <h5>Rp. 7.000</h5>
+                            <div class="jumlahpesan">
+                                <button onclick="kurangTermendil()">-</button>
+                                <span id="ngumbe1">0</span>
+                                <button onclick="tambahTermendil()">+</button>
+                            </div>
+                            <button onclick="termendil()" class="tombolpesan">Pesan</button>
+                        </div>
+                        <div class="minuman1">
+                            <img src="assets/img/minuman/tehsu.jpg" class="gambar-menu" id="tehsu">
+                            <h4 class="namamakanan">Teh Susu Mbok Darmi</h4>
+                            <h5>Rp. 5.000</h5>
+                            <div class="jumlahpesan">
+                                <button onclick="kurangTehsu()">-</button>
+                                <span id="ngumbe2">0</span>
+                                <button onclick="tambahTehsu()">+</button>
+                            </div>
+                            <button onclick="tehsu()" class="tombolpesan">Pesan</button>
+                        </div>
+                        <div class="minuman1">
+                            <img src="assets/img/minuman/lemon.jpg" class="gambar-menu" id="lemon">
+                            <h4 class="namamakanan">Lemon Ice</h4>
+                            <h5>Rp. 5.000</h5>
+                            <div class="jumlahpesan">
+                                <button onclick="kurangLemon()">-</button>
+                                <span id="ngumbe3">0</span>
+                                <button onclick="tambahLemon()">+</button>
+                            </div>
+                            <button onclick="lemon()" class="tombolpesan">Pesan</button>
+                        </div>
+                        <div class="minuman1">
+                            <img src="assets/img/minuman/galon.jpeg" class="gambar-menu" id="galon">
+                            <h4 class="namamakanan">Le minerale Galon</h4>
+                            <h5>Rp. 3.500</h5>
+                            <div class="jumlahpesan">
+                                <button onclick="kurangGalon()">-</button>
+                                <span id="ngumbe4">0</span>
+                                <button onclick="tambahGalon()">+</button>
+                            </div>
+                            <button onclick="galon()" class="tombolpesan">Pesan</button>
+                        </div>          
+                    </div>
+                </div>
+            </div>
+            <div class="pembungkus-pembayaran">
+                <div class="bagian-bayar">
+                    <div class="pesanan">
+                        <h3>Total Pesanan</h3>
+                        <h3>Rp. <span id="total">0</span>
+                        <h4>Rincian :</h4>
+                        <table class="detailpesanan">
+                            <thead>
+                                <th>Menu</th>
+                                <th>Pesanan</th>
+                                <th>Harga Satuan</th>
+                                <th>Jumlah</th>
+                            </thead>
+                            <tbody class="menubakso" id="menu-bakso">
+                                <td>Bakso</td>
+                                <td><span id="kalipesanBakso">0</span> x</td>
+                                <td>Rp 15000</td>
+                                <td>Rp <span id="jumlahrincianbakso">0</span>
+                            </tbody>
+                            <tbody class="menuwareg" id="menu-wareg">
+                                <td>Wareg</td>
+                                <td><span id="kalipesanWareg">0</span> x</td>
+                                <td>Rp 45000</td>
+                                <td>Rp <span id="jumlahrincianwareg">0</span>
+                            </tbody>
+                            <tbody class="menunasgor" id="menu-nasgor">
+                                <td>Nasgor</td>
+                                <td><span id="kalipesanNasgor">0</span> x</td>
+                                <td>Rp 12500</td>
+                                <td>Rp <span id="jumlahrinciannasgor">0</span>
+                            </tbody>
+                            <tbody class="menusate" id="menu-sate">
+                                <td>Sate</td>
+                                <td><span id="kalipesanSate">0</span> x</td>
+                                <td>Rp 15000</td>
+                                <td>Rp <span id="jumlahrinciansate">0</span>
+                            </tbody>
+                            <tbody class="menutermendil" id="menu-termendil">
+                                <td>Termendil</td>
+                                <td><span id="kalipesanTermendil">0</span> x</td>
+                                <td>Rp 7000</td>
+                                <td>Rp <span id="jumlahrinciantermendil">0</span>
+                            </tbody>
+                            <tbody class="menutehsu" id="menu-tehsu">
+                                <td>Teh Susu</td>
+                                <td><span id="kalipesanTehsu">0</span> x</td>
+                                <td>Rp 5000</td>
+                                <td>Rp <span id="jumlahrinciantehsu">0</span>
+                            </tbody>
+                            <tbody class="menulemon" id="menu-lemon">
+                                <td>Lemon ice</td>
+                                <td><span id="kalipesanLemon">0</span> x</td>
+                                <td>Rp 5000</td>
+                                <td>Rp <span id="jumlahrincianlemon">0</span>
+                            </tbody>
+                            <tbody class="menugalon" id="menu-galon">
+                                <td>Le Galon</td>
+                                <td><span id="kalipesanGalon">0</span> x</td>
+                                <td>Rp 3500</td>
+                                <td>Rp <span id="jumlahrinciangalon">0</span>
+                            </tbody>
+
+                        </table>
+                    </div>
+                    <div class="pembayaran">
+                        <h3>Pembayaran</h3>
+                        <input type="number" id="uang">
+                        <button onclick="bayar()">Bayar</button>
+                    </div>
+                </div>
+            </div>
+            
+        </section>
+    </main>
+    <footer>
+        <h6>KopiNang-Aku Dengan Bissmilah - 2026</h6>
+    </footer>
+    <script src="script.js"></script>
+</body>
+</html>

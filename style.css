@@ -1,0 +1,252 @@
+. {
+    padding: 0;
+    margin: 0;
+    box-sizing: border-box;
+}
+
+.body {
+    background-color: rgb(141, 61, 8);
+}
+
+.navigasi {
+    position: fixed;
+    width: 96%;
+    background-color: rgba(255, 251, 0, 0.301);
+    padding: 20px;
+    color: aqua;
+}
+
+.pembungkus-navigasi {
+    height: 50px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    text-decoration: none;
+}
+
+.logo {
+    size: 70px;
+    font-family: "Bitcount Prop Single", system-ui;
+}
+
+.pembungkus-navigasi a {
+    color: rgb(255, 255, 255);
+    text-decoration: none;
+}
+
+.navigasinya ul {
+    list-style: none;
+    text-decoration: none;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 20px;
+}
+
+.hero-section {
+    background: 
+        linear-gradient(rgba(0, 0, 0, 0.5), #ffdc4177), 
+        url('assets/img/background.jpg'); 
+    padding-top: 90px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 20px;
+    padding-bottom: 40px;
+}
+
+.bagian-menu {
+    padding-left: 10px;
+    color: #f9f9f9;
+    text-align: center;
+    width: 70%;
+    text-decoration: none;
+    justify-content: space-between;
+    align-items: center;
+    gap: 20px;
+}
+
+.makanan {
+    background-color: rgba(165, 42, 42, 0.555);
+    border-radius: 15px;
+    padding: 10px;
+    align-items: center;
+    justify-content: center;
+    text-align: center;
+}
+
+.pembungkus-makanan {
+    color: #0f0f0f;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    margin-bottom: 10px;
+    gap: 30px;
+}
+
+.makanan1 {
+    background-color: antiquewhite;
+    padding: 15px;
+    border-radius: 10px;
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+    justify-content: center;
+    align-items: center;
+}
+
+.makanan1:hover {
+    scale: 1.1;
+    transition: 0.5;
+    box-shadow: 100px;
+    border: 3px solid #ffbb00;
+}
+
+.gambar-menu {
+    width: 200px;
+    height: auto;
+    border-radius: 50%;
+}
+
+.judulmenu {
+    color: aliceblue;
+}
+
+.deskripsi {
+    text-align: left;
+}
+
+.namamakanan {
+    font-weight: bold;
+}
+
+.tombolpesan {
+    background-color: rgb(217, 255, 0);
+    height: 30px;
+    width: 75%;
+    border-radius: 15px;
+}
+
+.minuman {
+    margin-top: 20px;
+    background-color: rgba(165, 42, 42, 0.555);
+    border-radius: 15px;
+    padding: 10px;
+    align-items: center;
+    justify-content: center;
+    text-align: center;
+}
+
+.pembungkus-minuman {
+    color: #0f0f0f;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    margin-bottom: 10px;
+    gap: 30px;
+}
+
+.minuman1 {
+    background-color: antiquewhite;
+    padding: 15px;
+    border-radius: 10px;
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+    justify-content: center;
+    align-items: center;
+}
+
+.minuman1:hover {
+    scale: 1.1;
+    box-shadow: 100px;
+    transition: 0.5;
+    border: 3px solid #ffbb00;
+}
+
+.gambar-menu {
+    width: 200px;
+    height: auto;
+    border-radius: 50%;
+}
+
+.judulmenu {
+    color: aliceblue;
+}
+
+.deskripsi {
+    text-align: left;
+}
+
+.namamakanan {
+    font-weight: bold;
+}
+
+.tombolpesan {
+    background-color: rgb(219, 206, 28);
+    height: 30px;
+    width: 75%;
+    border-radius: 15px;
+}
+
+.tombolpesan:hover {
+    background-color: rgb(209, 17, 17);
+    text-decoration-color: aliceblue;
+}
+
+
+.pembungkus-pembayaran {
+    position: fixed; /* Membuatnya tetap pada viewport */
+    top: 100px;          /* Tempelkan di bagian atas layar */
+    right: 0;        /* Tempelkan di bagian kanan layar */
+    width: 25%;      /* Tentukan lebar yang sama dengan padding-right di atas */
+    background-color: #f9f9f9; /* Agar mudah dibedakan */
+    border-left: 3px solid #ffbb00;
+    border-bottom: 3px solid #ffbb00;
+    padding: 20px;
+    margin-right: 20px;
+    margin-top: 120px;
+    border-radius: 15px;
+
+}
+
+.bagian-bayar {
+    align-items: center;
+}
+
+.jumlahpesan {
+    padding-bottom: 8px;
+}
+
+.footer {
+    text-align: center;
+    align-items: center;
+}
+
+.menubakso {
+    display: none;
+}
+
+.menuwareg {
+    display: none;
+}
+
+.menunasgor {
+    display: none;
+}
+
+.menusate {
+    display: none;
+}
+
+.menutermendil {
+    display: none;
+}
+
+.menutehsu {
+    display: none;
+}
+
+.menulemon {
+    display: none;
+}
+
+.menugalon {
+    display: none;
+}
