@@ -210,6 +210,19 @@
     align-items: center;
 }
 
+.tombolbayar {
+    background-color: rgba(11, 245, 136, 0.719);
+    height: 30px;
+    width: auto;
+    border-radius: 15px;
+}
+
+.inputnominal {
+    height: 30px;
+    background-color: #ffbb00cc;
+    border-radius: 10px;
+}
+
 .jumlahpesan {
     padding-bottom: 8px;
 }
